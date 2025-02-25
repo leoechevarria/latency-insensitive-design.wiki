@@ -24,3 +24,17 @@ Welcome to the latency-insensitive-design wiki!
 * SVAs for AXI Stream
 * Wavedrom waveforms
 * Simple simulations (cocotb, verilator)
+
+### Design elements
+* Skid buffers
+* FIFOs
+* Crossbars / NoCs
+
+### LID
+* What it is
+* Why
+* Variants (valid-only, backpressure)
+* Commercial implementations (AXI Stream, Avalon Streaming, differences)
+* How to abstract
+* Common pitfalls
+* Coding guidelines
