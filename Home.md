@@ -35,6 +35,6 @@ Welcome to the latency-insensitive-design wiki!
 * Why
 * Variants (valid-only, backpressure)
 * Commercial implementations (AXI Stream, Avalon Streaming, differences)
-* How to abstract
 * Common pitfalls
 * Coding guidelines
+* System design, how to abstract, buffering distribution
