@@ -12,7 +12,7 @@ Welcome to the latency-insensitive-design wiki!
 * open source repos (lowRISC, Chips Alliance, FOSSi, Antmicro, 
 * Tilelink, Rocketchip
 * whatever ZeroASIC is doing regarding this
-* HDHDL (Chisel, Spade, Bluespec, Veryl, FirRTL, Pipelinec, Migen, SpinalHDL, PyRTL, Amaranth/nMigen)
+* HDHDL (Chisel, Spade, Bluespec, Veryl, Pipelinec, Migen, SpinalHDL, PyRTL, Amaranth/nMigen, TL-Verilog, ROHD)
 * Bespoke Silicon Group
 * Alex Forencich AXI Github repo
 * HDL-modules by Lukas Vik, et al.
